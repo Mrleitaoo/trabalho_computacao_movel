@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/edtQuestion"
+            android:hint="Pergunta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/edtOp1"
+            android:hint="Opção 1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/edtOp2"
+            android:hint="Opção 2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/edtOp3"
+            android:hint="Opção 3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/edtOp4"
+            android:hint="Opção 4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- RadioGroup para marcar a resposta correta -->
+        <RadioGroup
+            android:id="@+id/radioGroupAnswer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="8dp">
+
+            <RadioButton
+                android:id="@+id/rbOp1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Resposta correta: Opção 1" />
+
+            <RadioButton
+                android:id="@+id/rbOp2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Resposta correta: Opção 2" />
+
+            <RadioButton
+                android:id="@+id/rbOp3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Resposta correta: Opção 3" />
+
+            <RadioButton
+                android:id="@+id/rbOp4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Resposta correta: Opção 4" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:text="Salvar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#800000"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:text="Excluir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="#CCCCCC"/>
+
+    </LinearLayout>
+</ScrollView>
